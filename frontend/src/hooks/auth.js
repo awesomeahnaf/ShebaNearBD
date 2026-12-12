@@ -3,12 +3,15 @@ import { useAuth } from '@/app/auth-context';
 import { mockChangeCredential, mockLogin, mockRegister } from '@/mocks/auth';
 import { api, apiOrMock } from './request';
 
+// Free hosting can need up to a minute to wake up, so sign-in waits longer than other calls.
+const AUTH_TIMEOUT = { timeout: 70_000 };
+
 export function useLogin() {
   const { signIn } = useAuth();
   return useMutation({
     mutationFn: (values) =>
       apiOrMock(
-        () => api.post('/auth/login/', values),
+        () => api.post('/auth/login/', values, AUTH_TIMEOUT),
         () => mockLogin(values),
       ),
     onSuccess: signIn,
@@ -20,7 +23,7 @@ export function useRegister() {
   return useMutation({
     mutationFn: (values) =>
       apiOrMock(
-        () => api.post('/auth/register/', values),
+        () => api.post('/auth/register/', values, AUTH_TIMEOUT),
         () => mockRegister(values),
       ),
     onSuccess: signIn,

@@ -1,7 +1,10 @@
 import i18n from '@/i18n';
 
 export function getErrorMessage(error, t) {
-  if (!error?.response) return t('common:errors.network');
+  if (!error?.response) {
+    if (error?.code === 'ECONNABORTED') return t('common:errors.timeout');
+    return t('common:errors.network');
+  }
   const { status, data } = error.response;
   const codeKey = `common:apiErrors.${data?.code}`;
   const byCode = data?.code && i18n.exists(codeKey) ? t(codeKey) : '';
