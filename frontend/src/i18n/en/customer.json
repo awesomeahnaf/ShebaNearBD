@@ -1,0 +1,206 @@
+{
+  "dashboard": {
+    "greeting": "Hello, {{name}}",
+    "newRequest": "Request a service",
+    "activeBookings": "Active bookings",
+    "noActive": "No active bookings",
+    "openRequests": "Requests waiting for a worker",
+    "seeMatches": "See matching workers",
+    "noRequests": "No open requests",
+    "viewAll": "View all bookings",
+    "subtitle": "Book trusted workers and follow every job from here.",
+    "quick": "Quick actions",
+    "stats": {
+      "active": "Active bookings",
+      "open": "Open requests",
+      "saved": "Saved workers"
+    }
+  },
+  "request": {
+    "title": "Request a service",
+    "subtitle": "Tell us what you need. We will show you the best workers for it.",
+    "forWorker": "You are booking {{name}}",
+    "category": "Which service?",
+    "skills": "What exactly? (optional)",
+    "description": "Describe the problem",
+    "descriptionPlaceholder": "For example: The AC is not cooling and water is dripping.",
+    "area": "Area",
+    "areaPlaceholder": "Choose your area",
+    "address": "Address",
+    "addressHint": "Only the worker you book will see it, after they accept.",
+    "date": "Preferred date",
+    "slot": "Preferred time",
+    "submit": "Continue",
+    "errors": {
+      "description": "Please describe the problem in a few words.",
+      "date": "Choose today or a later date."
+    },
+    "bookingWorker": "You are booking",
+    "worksIn": "Works in",
+    "change": "Change",
+    "submitBook": "Send booking request",
+    "workerMissing": "We could not find this worker.",
+    "offlineTitle": "{{name}} is not taking jobs right now",
+    "offlineText": "Pick another worker, or send your request to every matching worker.",
+    "findOthers": "Find other workers",
+    "requestAll": "Send to matching workers",
+    "workerUnavailable": "This worker cannot take this request right now. Check the service and area, or choose another worker.",
+    "photos": "Photos of the problem (optional)",
+    "photosHint": "Up to {{max}} photos. Only you and the worker you book can see them.",
+    "photosFull": "You have added the most photos allowed.",
+    "photosFailed_one": "Your request was sent, but 1 photo could not be uploaded. Add it again from the booking page.",
+    "photosFailed_other": "Your request was sent, but {{count}} photos could not be uploaded. Add them again from the booking page."
+  },
+  "matches": {
+    "title": "Matching workers",
+    "subtitle": "Best matches first. Compare trust scores and verified jobs, then book.",
+    "emptyTitle": "No available workers match this request right now",
+    "emptyText": "Try again later or change the area.",
+    "book": "Book",
+    "alreadyBooked": "This request already has an active booking.",
+    "viewBooking": "View booking",
+    "booked": "Request sent. The worker will reply soon.",
+    "cancel": "Cancel this request",
+    "cancelTitle": "Cancel this request?",
+    "cancelMessage": "It will be removed from your waiting list and no worker will see it.",
+    "cancelled": "Request cancelled"
+  },
+  "bookings": {
+    "title": "My bookings",
+    "tabs": {
+      "active": "Active",
+      "past": "Past"
+    },
+    "empty": "No bookings here"
+  },
+  "detail": {
+    "title": "Booking #{{id}}",
+    "worker": "Worker",
+    "call": "Call {{name}}",
+    "contactHidden": "The worker's phone number appears after they accept.",
+    "job": "Job details",
+    "timeline": "Progress",
+    "notes": "Worker's notes",
+    "cancelReason": "Cancellation reason",
+    "disputeReason": "Problem reported",
+    "verified": "Confirmed. This job is now part of the worker's verified history."
+  },
+  "actions": {
+    "confirm": "Confirm the job is done",
+    "confirmTitle": "Is the job done?",
+    "confirmMessage": "Confirm only if the work is finished properly. This adds the job to the worker's verified history.",
+    "cancel": "Cancel booking",
+    "cancelTitle": "Cancel this booking?",
+    "cancelMessage": "The worker will be told. Please give a short reason.",
+    "cancelLabel": "Reason for cancelling",
+    "dispute": "Report a problem",
+    "disputeTitle": "Report a problem",
+    "disputeMessage": "ShebaNearBD support will review the job and contact you.",
+    "disputeLabel": "What went wrong?",
+    "review": "Rate this worker",
+    "done": {
+      "confirm": "Thank you! The job is confirmed.",
+      "cancel": "The booking is cancelled.",
+      "dispute": "Your report was sent to support."
+    }
+  },
+  "summary": {
+    "date": "Date",
+    "time": "Time",
+    "area": "Area",
+    "address": "Address",
+    "problem": "Problem",
+    "photos": "Photos",
+    "addPhoto": "Add a photo"
+  },
+  "review": {
+    "title": "Rate this job",
+    "subtitle": "How did {{name}} do with your {{service}} job?",
+    "hireAgain": "Would you hire this worker again?",
+    "yes": "Yes",
+    "no": "No",
+    "comment": "Anything else to say? (optional)",
+    "commentHint": "Your words help other customers. Do not share phone numbers.",
+    "submit": "Send review",
+    "thanks": "Thank you! Your review is saved.",
+    "alreadyDone": "You already reviewed this job.",
+    "notYet": "You can review this job after it is finished.",
+    "backToJob": "Back to the job",
+    "errors": {
+      "rating": "Please choose 1 to 5 stars.",
+      "hireAgain": "Please choose yes or no.",
+      "comment": "Please keep it under 1000 characters."
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "bell": "Notifications",
+    "bellUnread_one": "Notifications, {{value}} unread",
+    "bellUnread_other": "Notifications, {{value}} unread",
+    "markAll": "Mark all as read",
+    "tabs": {
+      "all": "All",
+      "unread": "Unread"
+    },
+    "none": "No notifications yet.",
+    "noneUnread": "You have read everything."
+  },
+  "account": {
+    "title": "My account",
+    "phone": "Phone number",
+    "name": "Full name",
+    "email": "Email (optional)",
+    "emailHint": "Used only for account messages.",
+    "language": "Language",
+    "save": "Save changes",
+    "saved": "Your account is updated.",
+    "pinTitle": "PIN",
+    "passwordTitle": "Password",
+    "credentialHint": "Change it if someone else may know it.",
+    "changePin": "Change PIN",
+    "changePassword": "Change password",
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email."
+    }
+  },
+  "favourites": {
+    "title": "Saved workers",
+    "subtitle": "Workers you trust, ready to book again.",
+    "viewAll": "See all ({{count}})",
+    "empty": "No saved workers yet",
+    "emptyHint": "Tap the heart on a worker's profile to save them here.",
+    "find": "Find workers",
+    "book": "Book",
+    "offline": "Not taking jobs"
+  },
+  "bookAgain": {
+    "action": "Book again"
+  },
+  "profile": {
+    "title": "My profile",
+    "edit": "Edit name and email",
+    "memberSince": "Member since {{date}}",
+    "changePhoto": "Change photo",
+    "removePhoto": "Remove photo",
+    "photoSaved": "Photo updated",
+    "stats": {
+      "bookings": "Bookings",
+      "active": "In progress",
+      "completed": "Completed",
+      "reviews": "Reviews written",
+      "saved_workers": "Saved workers"
+    },
+    "areaTitle": "My area",
+    "areaHint": "We use this to find workers near you in new requests and the assistant.",
+    "area": "Area",
+    "noArea": "Not set",
+    "saveArea": "Save area",
+    "areaSaved": "Area saved",
+    "links": {
+      "bookings": "My bookings",
+      "saved": "Saved workers",
+      "settings": "Account settings and password"
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "appName": "ShebaNearBD",
+  "tagline": "Verified skills. Trusted work.",
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "retry": "Try again",
+    "submit": "Submit",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "logout": "Log out",
+    "logoutConfirm": "Log out of ShebaNearBD?",
+    "login": "Log in",
+    "viewAll": "View all",
+    "reload": "Reload page"
+  },
+  "states": {
+    "loading": "Loading…",
+    "empty": "Nothing here yet",
+    "error": "Something went wrong",
+    "comingSoon": "Coming soon"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "No internet connection. Check your network and try again.",
+    "notFound": "We couldn't find that.",
+    "forbidden": "You don't have permission to do this.",
+    "required": "This field is required.",
+    "pageCrashed": "This page ran into a problem.",
+    "phone": "Enter a valid mobile number, like 01712345678.",
+    "pinFormat": "The PIN must be exactly 6 digits.",
+    "pinWeak": "This PIN is too easy to guess. Choose a different one.",
+    "pinMismatch": "The two PINs do not match.",
+    "passwordMin": "Use at least 8 characters.",
+    "passwordMismatch": "The two passwords do not match."
+  },
+  "pagination": {
+    "label": "Pages",
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {{page}} of {{total}}"
+  },
+  "roles": {
+    "CUSTOMER": "Customer",
+    "WORKER": "Worker",
+    "CONTRACTOR": "Contractor",
+    "ADMIN": "Admin"
+  },
+  "status": {
+    "PENDING": "New request",
+    "ACCEPTED": "Accepted",
+    "DECLINED": "Declined",
+    "EXPIRED": "Expired",
+    "ON_THE_WAY": "On the way",
+    "IN_PROGRESS": "Work in progress",
+    "AWAITING_CONFIRMATION": "Waiting for confirmation",
+    "COMPLETED": "Completed",
+    "AUTO_CLOSED": "Closed automatically",
+    "CANCELLED": "Cancelled",
+    "DISPUTED": "Under review"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "বাংলা"
+  },
+  "nav": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "profile": "Profile",
+    "help": "Help",
+    "dashboard": "Dashboard",
+    "findWorkers": "Find workers",
+    "newRequest": "New request",
+    "bookings": "My bookings",
+    "notifications": "Notifications",
+    "account": "Account",
+    "verifications": "Verifications",
+    "reports": "Reports",
+    "users": "Users",
+    "catalog": "Catalog",
+    "mainMenu": "Main menu",
+    "favourites": "Saved"
+  },
+  "upload": {
+    "choose": "Choose file",
+    "takePhoto": "Take photo",
+    "remove": "Remove {{name}}",
+    "tooLarge": "{{name}} is larger than {{max}} MB.",
+    "wrongType": "{{name}} is not an allowed file type."
+  },
+  "rating": {
+    "outOf": "{{value}} out of 5",
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars"
+  },
+  "dev": {
+    "viewAs": "Mock data — view as",
+    "guest": "Guest"
+  },
+  "examples": {
+    "listTitle": "Example list",
+    "listDescription": "Reference page: list with loading, error, empty states and pagination.",
+    "detailTitle": "Example detail",
+    "formTitle": "Example form",
+    "formDescription": "Reference page: form with validation, tiles, stars and server errors.",
+    "new": "New item",
+    "empty": "No items yet",
+    "fields": {
+      "title": "Job title",
+      "titleHint": "At least 3 characters",
+      "category": "Category",
+      "categoryPlaceholder": "Choose a category",
+      "urgency": "How urgent is it?",
+      "rating": "Rating",
+      "notes": "Notes",
+      "area": "Area",
+      "status": "Status",
+      "created": "Created"
+    },
+    "categories": {
+      "ac": "AC repair",
+      "plumbing": "Plumbing",
+      "electrical": "Electrical"
+    },
+    "urgency": {
+      "low": "Not urgent",
+      "normal": "This week",
+      "urgent": "Today"
+    },
+    "errors": {
+      "titleMin": "Title must be at least 3 characters.",
+      "ratingMin": "Choose at least 1 star."
+    },
+    "saved": "Saved successfully."
+  },
+  "apiErrors": {
+    "invalid_credentials": "Phone number or PIN/password is incorrect.",
+    "account_locked": "Your account is locked after too many wrong attempts. Please contact support.",
+    "account_suspended": "Your account is suspended. Please contact support.",
+    "throttled": "Too many tries. Please wait a minute and try again.",
+    "in_use": "This item is in use and cannot be deleted. Deactivate it instead.",
+    "invalid_transition": "This job cannot move to that step now. Refresh the page.",
+    "action_not_allowed": "You cannot do this on this job.",
+    "worker_busy": "Finish your current job before starting another one.",
+    "request_not_open": "This request already has a booking or is closed.",
+    "already_verified": "This is already verified.",
+    "already_pending": "You already sent this. Please wait for the review.",
+    "already_decided": "This request was already decided. Refresh the page.",
+    "skill_removed": "The worker removed this skill from their profile.",
+    "already_reported": "You already reported this. Our team is looking at it.",
+    "not_found": "We could not find that. It may have been removed.",
+    "permission_denied": "You do not have permission to do this.",
+    "not_authenticated": "Please log in again.",
+    "account_inactive": "This account is not active.",
+    "request_closed": "This request is closed, so its photos cannot be changed.",
+    "assistant_off": "The assistant is not available right now.",
+    "assistant_daily_limit": "You have used all your assistant messages for today. Please try again tomorrow.",
+    "assistant_busy": "Please wait for the answer to your last message."
+  },
+  "worker": {
+    "availability": {
+      "AVAILABLE": "Available now",
+      "BUSY": "Busy",
+      "OFFLINE": "Offline"
+    },
+    "identityVerified": "Identity verified",
+    "evidenceVerified": "Skill checked",
+    "verifiedJobs_one": "{{count}} verified job",
+    "verifiedJobs_other": "{{count}} verified jobs",
+    "newOnSkillPass": "New on ShebaNearBD",
+    "trust": "Trust {{score}}",
+    "trustLabel": "Trust score",
+    "reviews_one": "{{count}} review",
+    "reviews_other": "{{count}} reviews",
+    "noReviews": "No reviews yet",
+    "years_one": "{{count}} year of experience",
+    "years_other": "{{count}} years of experience",
+    "moreAreas": "+{{count}} more",
+    "visitCharge": "Visit charge {{amount}}",
+    "freeVisit": "No visit charge",
+    "fromPrice": "from {{amount}}",
+    "visitChargeLabel": "Visit charge"
+  },
+  "booking": {
+    "actor": {
+      "CUSTOMER": "By the customer",
+      "WORKER": "By the worker",
+      "ADMIN": "By ShebaNearBD support",
+      "SYSTEM": "Automatically"
+    },
+    "slots": {
+      "MORNING": "Morning (8am–12pm)",
+      "AFTERNOON": "Afternoon (12pm–5pm)",
+      "EVENING": "Evening (5pm–9pm)"
+    },
+    "requestStatus": {
+      "OPEN": "Looking for a worker",
+      "BOOKED": "Booked",
+      "CLOSED": "Done",
+      "CANCELLED": "Cancelled"
+    },
+    "matchReasons": {
+      "serves_area": "Works in {{area}}",
+      "skill_match": "Has the exact skill",
+      "category_match": "Works in this service",
+      "available_now": "Available now",
+      "high_trust": "High trust score ({{score}})",
+      "category_experience_one": "{{count}} verified job in this service",
+      "category_experience_other": "{{count}} verified jobs in this service"
+    }
+  },
+  "trust": {
+    "factors": {
+      "completion": "Finishes accepted jobs",
+      "rating": "Customer ratings",
+      "verified_jobs": "Verified jobs",
+      "cancellation": "Rarely cancels",
+      "response": "Replies quickly",
+      "identity": "Identity checked",
+      "experience": "Years of experience"
+    },
+    "points": "{{points}} / {{weight}}",
+    "prior": "Not enough jobs yet, so a fair starting value is used.",
+    "detail": {
+      "completion": "Finished {{finished}} of {{accepted}} accepted jobs",
+      "rating": "{{average}} average from {{count}} reviews",
+      "ratingNone": "No reviews yet, so a fair starting value is used.",
+      "verified_jobs": "{{verified}} customer-confirmed jobs (full points at {{cap}})",
+      "cancellation": "Cancelled {{cancelled}} of {{accepted}} accepted jobs",
+      "response": "Usually replies in {{median_minutes}} minutes",
+      "responseHours": "Usually replies in {{hours}} hours",
+      "identityYes": "NID checked by ShebaNearBD",
+      "identityNo": "Identity not checked yet",
+      "experience": "{{years}} years of experience (full points at 10)"
+    }
+  },
+  "review": {
+    "dimensions": {
+      "quality": "Work quality",
+      "professionalism": "Behaviour",
+      "punctuality": "On time",
+      "communication": "Communication"
+    },
+    "wouldHireAgain": "Would hire again"
+  },
+  "history": {
+    "confirmedBy": "Confirmed by {{name}}",
+    "noReview": "No review left"
+  },
+  "verification": {
+    "type": {
+      "IDENTITY": "Identity (NID)",
+      "SKILL_EVIDENCE": "Skill proof"
+    },
+    "status": {
+      "PENDING": "Waiting for review",
+      "APPROVED": "Approved",
+      "REJECTED": "Not accepted"
+    }
+  },
+  "report": {
+    "reason": {
+      "NO_SHOW": "Did not come",
+      "POOR_WORK": "Poor work",
+      "OVERCHARGING": "Asked for too much money",
+      "MISCONDUCT": "Bad behaviour",
+      "FAKE_PROFILE": "Fake profile",
+      "INAPPROPRIATE": "Rude or unsuitable words",
+      "OTHER": "Something else"
+    },
+    "status": {
+      "OPEN": "New",
+      "IN_REVIEW": "Being checked",
+      "RESOLVED": "Resolved",
+      "DISMISSED": "Dismissed"
+    },
+    "target": {
+      "BOOKING": "Job",
+      "WORKER": "Worker profile",
+      "REVIEW": "Review"
+    },
+    "fault": {
+      "WORKER": "Worker",
+      "CUSTOMER": "Customer",
+      "NONE": "No one"
+    },
+    "dispute": "Dispute"
+  },
+  "notifications": {
+    "unread": "Unread",
+    "newJob": {
+      "title": "New job!",
+      "detail": "{{category}}, {{area}}",
+      "open": "See job"
+    },
+    "types": {
+      "NEW_JOB": {
+        "title": "New job: {{category}}, {{area}}",
+        "body": "Tap to see and accept it."
+      },
+      "BOOKING_ACCEPTED": {
+        "title": "{{name}} accepted your job",
+        "body": "{{category}} — you can call them now."
+      },
+      "BOOKING_DECLINED": {
+        "title": "{{name}} cannot take your job",
+        "body": "Please choose another worker."
+      },
+      "BOOKING_EXPIRED": {
+        "title": "{{name}} did not answer in time",
+        "body": "Please choose another worker."
+      },
+      "BOOKING_CANCELLED": {
+        "title": "Job cancelled: {{category}}",
+        "body": "{{reason}}"
+      },
+      "WORKER_ON_THE_WAY": {
+        "title": "{{name}} is on the way",
+        "body": "{{category}} — arriving soon."
+      },
+      "JOB_STARTED": {
+        "title": "{{name}} started the job",
+        "body": "{{category}}"
+      },
+      "CONFIRM_COMPLETION": {
+        "title": "Is the job done?",
+        "body": "{{name}} says the job is finished. Confirm or report a problem."
+      },
+      "JOB_COMPLETED": {
+        "title": "Job confirmed: {{category}}",
+        "body": "The customer confirmed the job is done."
+      },
+      "JOB_AUTO_CLOSED": {
+        "title": "Job closed: {{category}}",
+        "body": "The customer did not answer, so the job was closed."
+      },
+      "BOOKING_DISPUTED": {
+        "title": "A problem was reported with a job",
+        "body": "{{category}} — the ShebaNearBD team will check."
+      },
+      "DISPUTE_RESOLVED": {
+        "title": "Problem resolved: {{category}}",
+        "body": "{{reason}}"
+      },
+      "REVIEW_RECEIVED": {
+        "title": "New review: {{stars}} stars",
+        "body": "{{category}}"
+      },
+      "VERIFICATION_APPROVED": {
+        "title": "Your documents were approved",
+        "body": "{{subject}}"
+      },
+      "VERIFICATION_REJECTED": {
+        "title": "Your documents were not accepted",
+        "body": "{{reason}}"
+      },
+      "REMINDER_DAY_BEFORE": {
+        "title": "Tomorrow: {{category}}",
+        "body": "{{slot}}, {{area}}. With {{name}}."
+      },
+      "REMINDER_SOON": {
+        "title": "In about an hour: {{category}}",
+        "body": "{{slot}}, {{area}}. With {{name}}."
+      }
+    }
+  },
+  "voice": {
+    "listen": "Read this screen aloud",
+    "stop": "Stop reading",
+    "speak": "Speak",
+    "listening": "Listening… tap to stop",
+    "errors": {
+      "blocked": "Microphone is blocked. Allow the microphone for this site in your browser settings.",
+      "network": "Voice typing needs Google Chrome or Edge with internet. It does not work in Brave or Firefox.",
+      "noSpeech": "I didn't hear anything. Tap the button and speak again.",
+      "language": "This browser cannot type this language by voice. Try Chrome on Android.",
+      "generic": "Voice typing stopped. Please try again."
+    }
+  },
+  "offline": {
+    "banner": "No internet. Some things will not work until you are back online."
+  },
+  "favourite": {
+    "add": "Save {{name}}",
+    "remove": "Remove {{name}} from saved",
+    "save": "Save",
+    "saved": "Saved",
+    "added": "Worker saved",
+    "removed": "Removed from saved"
+  },
+  "photos": {
+    "title": "Problem photo",
+    "open": "Open photo {{number}}",
+    "remove": "Remove photo {{number}}",
+    "loadError": "Could not load this photo"
+  },
+  "push": {
+    "title": "Get alerts on this phone",
+    "text": "New jobs, replies and reminders will show up even when ShebaNearBD is closed.",
+    "enable": "Turn on alerts",
+    "disable": "Turn off",
+    "dismiss": "Not now",
+    "turnedOn": "Alerts are on for this phone",
+    "denied": "Alerts are blocked. Allow notifications for ShebaNearBD in your browser settings.",
+    "failed": "Could not turn on alerts. Please try again.",
+    "iosHint": "On iPhone, tap Share, then Add to Home Screen, and open ShebaNearBD from there to get alerts.",
+    "settingsTitle": "Phone alerts",
+    "onHere": "On for this phone.",
+    "offHere": "Off for this phone.",
+    "blocked": "Blocked in your browser settings. Allow notifications for ShebaNearBD to turn them on.",
+    "unsupported": "This browser cannot show alerts. Try Chrome on Android.",
+    "notReady": "Alerts are not available yet."
+  },
+  "assistant": {
+    "open": "Ask ShebaNearBD",
+    "title": "ShebaNearBD assistant",
+    "close": "Close assistant",
+    "startOver": "Start a new chat",
+    "placeholder": "Type your question…",
+    "send": "Send",
+    "privacy": "Don't share phone numbers, NID or PINs here.",
+    "remaining_one": "{{count}} message left today",
+    "remaining_other": "{{count}} messages left today",
+    "intro": "Hi! Tell me what needs fixing and where you live. I'll find trusted workers for you.",
+    "introWorker": "Hi! Ask me how to get more jobs, what your trust score means, or about your jobs.",
+    "thinking": "Thinking",
+    "book": "Book",
+    "suggestions": {
+      "customer": [
+        "My AC is not cooling",
+        "I need a plumber in Dhanmondi",
+        "Where is my booking?",
+        "How do I know a worker is safe?"
+      ],
+      "worker": ["How can I get more jobs?", "What is my trust score?", "Do I have a job today?"]
+    },
+    "errors": {
+      "assistant_timeout": "That took too long. Please ask again.",
+      "assistant_unavailable": "The assistant is busy right now. Please try again in a minute.",
+      "assistant_session_limit": "This chat is full. Tap start over to begin a new one.",
+      "generic": "Something went wrong. Please try again.",
+      "assistant_rate_limited": "Too many questions right now. Please wait a minute and try again."
+    },
+    "demoBadge": "Demo",
+    "demoNote": "Demo mode: quick answers from ShebaNearBD data. Full AI answers come later."
+  },
+  "access": {
+    "title": "This page is for: {{role}}",
+    "signedInAs": "You are logged in as {{name}} ({{role}}). Log in with the right account to open it.",
+    "switch": "Log in with another account",
+    "home": "Go to my home"
+  }
+}
